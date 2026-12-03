@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Jeni Evangeline Sugirtha — Computer Science and Business Systems Student and Aspiring Developer."
+  />
+  <title>Jeni Evangeline Sugirtha | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Animated Midnight Background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <span class="bg-orb bg-orb--blue"></span>
+    <span class="bg-orb bg-orb--violet"></span>
+    <span class="bg-orb bg-orb--cyan"></span>
+  </div>
+
+  <main class="app-shell">
+    <!-- ==================== 1. LANDING VIEW (INITIAL SCREEN) ==================== -->
+    <section
+      id="landing-view"
+      class="view view--landing is-active"
+      aria-labelledby="landing-name"
+    >
+      <div class="landing-card glass-panel">
+        <div class="landing-grid">
+          <div class="landing-info">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>SpireX Portfolio &middot; Class of 2028</span>
+            </div>
+
+            <h1 id="landing-name" class="landing-title">
+              Jeni Evangeline <span class="text-gradient">Sugirtha</span>
+            </h1>
+
+            <p class="landing-role">
+              Computer Science and Business Systems Student
+              <span class="role-separator" aria-hidden="true">|</span>
+              Aspiring Developer
+            </p>
+
+            <p class="landing-intro">
+              Passionate about software development, web technologies, and data analytics.
+              I enjoy learning new technologies, solving problems, and building clean,
+              practical applications.
+            </p>
+
+            <div class="landing-actions">
+              <button
+                type="button"
+                id="explore-me-btn"
+                class="btn btn-primary"
+                data-view-target="explore-view"
+              >
+                <span>Explore Me</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                id="my-resume-btn"
+                class="btn btn-secondary"
+                data-view-target="resume-view"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline stroke-linecap="round" stroke-linejoin="round" points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+                <span>My Resume</span>
+              </button>
+            </div>
+
+            <div class="landing-socials" aria-label="Social and Contact Links">
+              <a
+                href="https://github.com/JeniEvangeline-02"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-link"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+              </a>
+
+              <a
+                href="https://linkedin.com/in/jeni-evangeline-sugirtha-135104353"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-link"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+              </a>
+
+              <a
+                href="mailto:jenisugirtha02@gmail.com"
+                class="social-icon-link"
+                aria-label="Send Email to jenisugirtha02@gmail.com"
+                title="Email"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m3 7 9 6 9-6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="landing-visual">
+            <div class="profile-orbit">
+              <div class="profile-ring" aria-hidden="true"></div>
+              <div class="profile-frame">
+                <img
+                  src="assets/Jeni%20Evangeline%20Sugirtha%20I.png"
+                  alt="Portrait of Jeni Evangeline Sugirtha"
+                  class="profile-photo"
+                />
+              </div>
+              <div class="profile-chip glass-chip">
+                <span class="chip-label">B.Tech CSBS</span>
+                <span class="chip-sep" aria-hidden="true">&bull;</span>
+                <span class="chip-value">2028</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. EXPLORE PORTFOLIO VIEW ==================== -->
+    <section
+      id="explore-view"
+      class="view view--explore"
+      aria-labelledby="explore-heading"
+      hidden
+    >
+      <header class="view-topbar glass-panel">
+        <div class="topbar-inner">
+          <button
+            type="button"
+            class="btn btn-ghost btn-back"
+            data-view-target="landing-view"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6 6-6-6 6-6" />
+            </svg>
+            <span>Back to Home</span>
+          </button>
+
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-label="Toggle section navigation"
+            aria-expanded="false"
+            aria-controls="explore-nav-menu"
+          >
+            <span>Sections</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+
+          <nav class="explore-nav" aria-label="Portfolio sections">
+            <ul id="explore-nav-menu" class="explore-nav-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#education">Education</a></li>
+              <li><a href="#internships">Internships</a></li>
+              <li><a href="#certifications">Certifications</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <button
+            type="button"
+            class="btn btn-secondary btn-sm"
+            data-view-target="resume-view"
+          >
+            My Resume
+          </button>
+        </div>
+      </header>
+
+      <div class="explore-container">
+        <div class="explore-hero-banner">
+          <span class="section-eyebrow">Developer Dossier</span>
+          <h2 id="explore-heading" class="view-heading">
+            About <span class="text-gradient">Jeni Evangeline Sugirtha</span>
+          </h2>
+        </div>
+
+        <!-- About Me -->
+        <section id="about" class="portfolio-section glass-panel reveal-card">
+          <div class="section-header">
+            <span class="section-tag">01 / Profile</span>
+            <h3>About Me</h3>
+          </div>
+          <div class="about-layout">
+            <p class="about-text">
+              I am a Computer Science and Business Systems student at V.S.B. Engineering College, Karur
+              (Class of 2028), passionate about software development, web technologies, and data analytics.
+              I enjoy learning new technologies, solving problems, and building practical applications
+              that bridge engineering precision with real-world impact.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-stat">
+                <span class="stat-value">B.Tech</span>
+                <span class="stat-label">CSBS &middot; 2028</span>
+              </div>
+              <div class="highlight-stat">
+                <span class="stat-value">11+</span>
+                <span class="stat-label">Tech Stack Skills</span>
+              </div>
+              <div class="highlight-stat">
+                <span class="stat-value">03</span>
+                <span class="stat-label">Featured Projects</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="portfolio-section">
+          <div class="section-header">
+            <span class="section-tag">02 / Capabilities</span>
+            <h3>Skills &amp; Competencies</h3>
+          </div>
+          <div class="skills-grid">
+            <article class="glass-panel skill-panel reveal-card">
+              <h4>Technical Skills</h4>
+              <ul class="pill-list">
+                <li class="skill-pill">Java</li>
+                <li class="skill-pill">Python</li>
+                <li class="skill-pill">C</li>
+                <li class="skill-pill">HTML</li>
+                <li class="skill-pill">CSS</li>
+                <li class="skill-pill">JavaScript</li>
+                <li class="skill-pill">React.js</li>
+                <li class="skill-pill">Tailwind CSS</li>
+                <li class="skill-pill">FastAPI</li>
+                <li class="skill-pill">PostgreSQL</li>
+                <li class="skill-pill">SQL</li>
+              </ul>
+            </article>
+
+            <article class="glass-panel skill-panel reveal-card">
+              <h4>Soft Skills</h4>
+              <ul class="pill-list pill-list--soft">
+                <li class="skill-pill skill-pill--soft">Communication</li>
+                <li class="skill-pill skill-pill--soft">Teamwork</li>
+                <li class="skill-pill skill-pill--soft">Leadership</li>
+                <li class="skill-pill skill-pill--soft">Time Management</li>
+                <li class="skill-pill skill-pill--soft">Problem Solving</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section id="projects" class="portfolio-section">
+          <div class="section-header">
+            <span class="section-tag">03 / Work</span>
+            <h3>Featured Projects</h3>
+          </div>
+          <div class="projects-grid">
+            <article class="glass-panel project-card reveal-card">
+              <div class="project-card-top">
+                <span class="project-index">01</span>
+                <span class="project-badge">AI &amp; Backend</span>
+              </div>
+              <h4>AI Farmer Advisory System</h4>
+              <p>
+                An intelligent farming assistance application that provides useful agricultural
+                recommendations to support data-driven farming decisions.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>SQLAlchemy</li>
+              </ul>
+            </article>
+
+            <article class="glass-panel project-card reveal-card">
+              <div class="project-card-top">
+                <span class="project-index">02</span>
+                <span class="project-badge">Healthcare Web App</span>
+              </div>
+              <h4>Medicine Quality Monitoring System</h4>
+              <p>
+                A web-based application designed to support medicine quality monitoring with
+                structured data management and reliable API endpoints.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </article>
+
+            <article class="glass-panel project-card reveal-card">
+              <div class="project-card-top">
+                <span class="project-index">03</span>
+                <span class="project-badge">Decision Support</span>
+              </div>
+              <h4>Insurance Comparator and Recommendation System</h4>
+              <p>
+                A system that helps users compare insurance plans side-by-side and explore
+                suitable recommendations tailored to their needs.
+              </p>
+              <ul class="tech-tags" aria-label="Focus area">
+                <li>Comparison Engine</li>
+                <li>Recommendation Logic</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- Education & Internships -->
+        <div class="two-col-sections">
+          <section id="education" class="portfolio-section">
+            <div class="section-header">
+              <span class="section-tag">04 / Academic</span>
+              <h3>Education</h3>
+            </div>
+            <article class="glass-panel timeline-card reveal-card">
+              <span class="timeline-period">Expected Graduation: 2028</span>
+              <h4>B.Tech Computer Science and Business Systems</h4>
+              <p class="timeline-org">V.S.B. Engineering College, Karur</p>
+              <p class="timeline-desc">
+                Pursuing an interdisciplinary curriculum combining core computer science,
+                software engineering, data analytics, and business systems.
+              </p>
+            </article>
+          </section>
+
+          <section id="internships" class="portfolio-section">
+            <div class="section-header">
+              <span class="section-tag">05 / Experience</span>
+              <h3>Internships</h3>
+            </div>
+            <article class="glass-panel timeline-card reveal-card">
+              <span class="timeline-period">Current Internship</span>
+              <h4>Web Development Intern</h4>
+              <p class="timeline-org">SpireX Foundation</p>
+              <p class="timeline-desc">
+                Developing clean, responsive, and interactive web applications using semantic
+                HTML5, modern CSS3, and vanilla JavaScript following professional coding standards.
+              </p>
+            </article>
+          </section>
+        </div>
+
+        <!-- Certifications -->
+        <section id="certifications" class="portfolio-section">
+          <div class="section-header">
+            <span class="section-tag">06 / Credentials</span>
+            <h3>Certifications &amp; Learning Tracks</h3>
+          </div>
+          <div class="cert-grid">
+            <article class="glass-panel cert-card reveal-card">
+              <span class="cert-status">Core Track</span>
+              <h4>Full-Stack Web &amp; UI Foundations</h4>
+              <p>
+                Practical mastery in HTML5, CSS3, JavaScript, React.js, and Tailwind CSS
+                applied across responsive web applications.
+              </p>
+            </article>
+            <article class="glass-panel cert-card reveal-card">
+              <span class="cert-status">Backend &amp; Data</span>
+              <h4>Python APIs &amp; Relational Databases</h4>
+              <p>
+                Hands-on experience building RESTful services and data-backed systems with
+                Python, FastAPI, Flask, SQLAlchemy, PostgreSQL, and SQL.
+              </p>
+            </article>
+            <article class="glass-panel cert-card reveal-card">
+              <span class="cert-status">Ongoing</span>
+              <h4>Academic &amp; Technical Skill Development</h4>
+              <p>
+                Continuously expanding competencies in Java, C, data analytics, and software
+                problem solving alongside B.Tech CSBS coursework.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Contact Information -->
+        <section id="contact" class="portfolio-section">
+          <div class="section-header">
+            <span class="section-tag">07 / Connect</span>
+            <h3>Contact Information</h3>
+          </div>
+          <div class="glass-panel contact-card reveal-card">
+            <p class="contact-lead">
+              Interested in collaborating, discussing projects, or sharing internship opportunities?
+              Reach out directly through any of the channels below.
+            </p>
+            <div class="contact-grid">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:jenisugirtha02@gmail.com" class="contact-value">
+                  jenisugirtha02@gmail.com
+                </a>
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  class="btn btn-ghost btn-xs"
+                  data-email="jenisugirtha02@gmail.com"
+                >
+                  Copy Email
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <a
+                  href="https://github.com/JeniEvangeline-02"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-value"
+                >
+                  github.com/JeniEvangeline-02
+                </a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <a
+                  href="https://linkedin.com/in/jeni-evangeline-sugirtha-135104353"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-value"
+                >
+                  linkedin.com/in/jeni-evangeline-sugirtha-135104353
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="view-footer">
+          <button
+            type="button"
+            class="btn btn-ghost"
+            data-view-target="landing-view"
+          >
+            &larr; Back to Home
+          </button>
+          <p class="footer-copy">
+            &copy; <span class="current-year">2026</span> Jeni Evangeline Sugirtha &middot; SpireX Personal Portfolio
+          </p>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== 3. RESUME VIEW ==================== -->
+    <section
+      id="resume-view"
+      class="view view--resume"
+      aria-labelledby="resume-heading"
+      hidden
+    >
+      <header class="view-topbar glass-panel no-print">
+        <div class="topbar-inner">
+          <button
+            type="button"
+            class="btn btn-ghost btn-back"
+            data-view-target="landing-view"
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6 6-6-6 6-6" />
+            </svg>
+            <span>Back to Home</span>
+          </button>
+
+          <div class="resume-topbar-actions">
+            <button
+              type="button"
+              class="btn btn-ghost btn-sm"
+              data-view-target="explore-view"
+            >
+              Explore Portfolio
+            </button>
+            <button
+              type="button"
+              id="print-resume-btn"
+              class="btn btn-secondary btn-sm"
+            >
+              Print / Save PDF
+            </button>
+            <button
+              type="button"
+              id="download-resume-btn"
+              class="btn btn-primary btn-sm"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5 5 5 5-5m-5 5V3" />
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="resume-container">
+        <article id="resume-sheet" class="resume-sheet glass-panel">
+          <header class="resume-header">
+            <div class="resume-identity">
+              <h2 id="resume-heading" class="resume-name">Jeni Evangeline Sugirtha</h2>
+              <p class="resume-role">
+                Computer Science and Business Systems Student | Aspiring Developer
+              </p>
+            </div>
+            <ul class="resume-contact-list">
+              <li>
+                <a href="mailto:jenisugirtha02@gmail.com">jenisugirtha02@gmail.com</a>
+              </li>
+              <li>
+                <a href="https://github.com/JeniEvangeline-02" target="_blank" rel="noopener noreferrer">
+                  github.com/JeniEvangeline-02
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/jeni-evangeline-sugirtha-135104353" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/jeni-evangeline-sugirtha-135104353
+                </a>
+              </li>
+            </ul>
+          </header>
+
+          <section class="resume-block">
+            <h3>Professional Summary</h3>
+            <p>
+              Computer Science and Business Systems undergraduate passionate about software development,
+              modern web technologies, and data analytics. Committed to continuous learning, structured
+              problem solving, and building practical full-stack and API-driven applications.
+            </p>
+          </section>
+
+          <section class="resume-block">
+            <h3>Education</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>B.Tech Computer Science and Business Systems</strong>
+                <span>Expected Graduation: 2028</span>
+              </div>
+              <p class="resume-entry-sub">V.S.B. Engineering College, Karur</p>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>Technical &amp; Soft Skills</h3>
+            <div class="resume-skills-cols">
+              <div>
+                <h4>Technical Skills</h4>
+                <p>Java, Python, C, HTML, CSS, JavaScript, React.js, Tailwind CSS, FastAPI, PostgreSQL, SQL</p>
+              </div>
+              <div>
+                <h4>Soft Skills</h4>
+                <p>Communication, Teamwork, Leadership, Time Management, Problem Solving</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>Projects</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>AI Farmer Advisory System</strong>
+                <span>Python, Flask, SQLAlchemy</span>
+              </div>
+              <p>
+                Intelligent farming assistance application that provides actionable agricultural
+                recommendations backed by structured data persistence.
+              </p>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>Medicine Quality Monitoring System</strong>
+                <span>FastAPI, PostgreSQL</span>
+              </div>
+              <p>
+                Web-based application built with FastAPI and PostgreSQL to support reliable
+                medicine quality monitoring workflows.
+              </p>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>Insurance Comparator and Recommendation System</strong>
+                <span>Comparison &amp; Recommendation</span>
+              </div>
+              <p>
+                Application enabling users to compare insurance plans and discover tailored
+                recommendations based on key criteria.
+              </p>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>Internship</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>Web Development Intern</strong>
+                <span>SpireX Foundation</span>
+              </div>
+              <p>
+                Designing and developing interactive portfolio and web components using semantic
+                HTML5, CSS3, and vanilla JavaScript.
+              </p>
+            </div>
+          </section>
+        </article>
+
+        <footer class="view-footer no-print">
+          <button
+            type="button"
+            class="btn btn-ghost"
+            data-view-target="landing-view"
+          >
+            &larr; Back to Home
+          </button>
+          <p class="footer-copy">
+            &copy; <span class="current-year">2026</span> Jeni Evangeline Sugirtha &middot; SpireX Personal Portfolio
+          </p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Back to Top Button (for scrolled views) -->
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top no-print"
+    aria-label="Back to top"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6" />
+    </svg>
+  </button>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
